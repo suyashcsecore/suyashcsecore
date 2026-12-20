@@ -56,6 +56,8 @@ I split the work into two steps. PDF-Parse reads the text across pages, then Gem
 
 </details>
 
+<img width="100%" src="assets/wheelio-night.svg" alt="A mint coupe driving past a city skyline at dusk">
+
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
 
 Customers can reserve cars while fleet owners track availability and revenue. I added checks to prevent overlapping bookings and reduced image payloads by **60%** with ImageKit.
@@ -119,7 +121,18 @@ A separate performance win came from the vehicle photos. I used Multer for uploa
 
 ## `$ git stats` · GitHub analytics
 
-<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="./assets/activity.svg" alt="Public repositories, stars, forks, primary languages and recent pushes"></a>
+[Dashboard runs](https://github.com/suyashcsecore/suyashcsecore/actions/workflows/profile-analytics.yml) · [How the chart is built](https://github.com/suyashcsecore/suyashcsecore/blob/main/scripts/profile_stats.py)
+
+<details>
+<summary>How to read the numbers</summary>
+
+The dashboard refreshes daily in UTC. It covers public repositories I own and excludes forks. The chart groups those repositories by creation month, including the current month so far. Language counts use each repository’s primary language.
+
+The 7, 30 and 90 day figures count distinct repositories with a push in each period. They include automated updates, and the periods overlap.
+
+</details>
+
+<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="./assets/activity.svg" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity"></a>
 
 
 
