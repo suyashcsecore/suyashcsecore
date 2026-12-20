@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/suyash-dark.svg">
-  <img width="100%" src="assets/suyash-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/portrait-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-pixel-dark.svg">
+  <img width="100%" src="assets/portrait-pixel-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
 </picture>
 
 <p align="center">
