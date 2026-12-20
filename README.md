@@ -153,7 +153,6 @@ I used Multer for uploads. The [image transformations](https://github.com/suyash
 
 - **6th out of 80+ teams** at Kaun Banega Codepati 2026 with Team NovaStrike
 - **AWS Academy Graduate** in Cloud Foundations
-- **9.20/10 CGPA** in Computer Science and Engineering
 
 ## `$ git stats` · GitHub analytics
 
