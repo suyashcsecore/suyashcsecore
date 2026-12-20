@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img width="100%" src="assets/banner-light.svg" alt="Suyash Mishra • Full-stack engineering, AI and AWS">
+  <img width="100%" src="assets/banner-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
 </picture>
 
 <p align="center">
