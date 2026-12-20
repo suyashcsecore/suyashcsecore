@@ -1,56 +1,106 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img width="100%" src="assets/banner-light.svg" alt="Suyash Mishra • Full-stack engineering, AI and AWS">
+</picture>
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2500&pause=800&center=true&vCenter=true&width=900&lines=Full+Stack+Web+Developer;AI+%26+Machine+Learning;DSA+in+JAVA;Always+Building+Cool+Projects" />
+<a href="https://linkedin.com/in/suyashmishra2006"><img src="https://img.shields.io/badge/LinkedIn-Suyash_Mishra-14755C?style=flat-square&labelColor=15212b" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/Suyash_cse_core/"><img src="https://img.shields.io/badge/LeetCode-250%2B_solved-14755C?style=flat-square&labelColor=15212b" alt="250+ LeetCode problems solved"></a>
+<img src="https://komarev.com/ghpvc/?username=suyashcsecore&style=flat-square&color=14755C&label=visitors" alt="Profile visits">
 </p>
 
-# 💫 Hi 👋, I'm Suyash Mishra
-**KIIT CSE’28 | Full-Stack Web Development | Aspiring Software & AI/ML Engineer | DSA in Java | AWS Academy Graduate | Video Editor @GDG KIIT | Cloud Computing @E Labs**
+## `$ whoami`
 
-Email Me 👉 **suyashcsecore@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+I’m **Suyash Mishra**, a B.Tech CSE student at KIIT in Bhubaneswar, graduating in 2028. I build web apps with TypeScript and the MERN stack. My recent AI projects help people read medical records in another language and turn a résumé into a career plan.
 
-- 🔭 **I’m currently working on:** Full Stack Web Development and AI/ML
-- 📫 **How to reach me:** suyashcsecore@gmail.com
-- 😄 **Pronouns:** Suyash
-- ⚡ **Fun fact_1:** Every bug is just an undocumented feature until proven otherwise.
-- ⚡ **Fun fact_2:** Git remembers every mistake I make, which is both helpful and terrifying.
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/suyash_bx7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suyashmishra2006) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@BlazygonX) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suyashcsecore@gmail.com) 
+I practice DSA in Java, teach AWS workshops at E Labs, and edit videos for GDG KIIT.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+## `$ ls projects/`
 
-## 🐍 My Contribution Snake
+<table>
+<tr><td colspan="2">
+<h3>Konnichiwa Japan</h3>
+A relocation guide for international residents in Japan. Users can translate medical PDFs, find hospitals on a map, and photograph an item to see how to sort it for disposal.<br><br>
+<b>34th of 575+ teams</b> · KIIT internal selection for Smart India Hackathon 2026 · Team TechTitans<br><br>
+<code>MERN</code> <code>Clerk</code> <code>Gemini</code> <code>Groq</code> <code>OpenStreetMap</code>
+</td></tr>
+<tr><td width="50%" valign="top">
+<h3><a href="https://wheelio-frontend.vercel.app/">Wheelio ↗</a></h3>
+Customers can book cars and fleet owners can track revenue. I added checks for overlapping bookings and cut image payloads by 60% with ImageKit.<br><br>
+<code>React</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code>
+</td><td width="50%" valign="top">
+<h3>Career Navigator</h3>
+Upload a résumé, preview the PDF, and explore a career plan based on the skills it contains. A chat interface handles follow-up questions.<br><br>
+<code>TypeScript</code> <code>React</code> <code>Vite</code> <code>NLP</code>
+</td></tr>
+</table>
+
+## `$ git log --oneline`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img width="100%" src="assets/timeline-light.svg" alt="Career timeline">
+</picture>
+
+<details><summary>Read experience as text</summary>
+
+- **Jun–Jul 2026 · KIIT Kareer School** — Built Career Navigator as an AI/ML intern.
+- **May–Aug 2026 · Unified Mentor** — Built 15+ REST endpoints as a full-stack intern.
+- **Mar 2026–present · E Labs KIIT** — Led AWS workshops for 100+ students as cloud computing assistant lead.
+- **Jan 2026–present · GDG KIIT** — Handled media and outreach for *Breaking an LLM* (5,000+ registrations).
+
+</details>
+
+## `$ cat stack.txt`
+
+| Area | Tools |
+| --- | --- |
+| Languages | Java · TypeScript · JavaScript · Python · C · C++ · SQL · Bash |
+| Frontend | React · Redux · Vite · Tailwind CSS · Framer Motion |
+| Backend | Node.js · Express · REST · JWT · Clerk · Mongoose |
+| Data & cloud | MongoDB · MySQL · Firebase · AWS EC2, S3 & IAM · Vercel |
+| AI & ML | NumPy · pandas · scikit-learn · Matplotlib · Gemini · Groq |
+| Tools & design | Git · Linux · Postman · Jupyter · Figma · After Effects |
+
+## `$ cat highlights.txt`
+
+- **6th of 80+ teams** at Kaun Banega Codepati with Team NovaStrike
+- **AWS Academy Graduate** in Cloud Foundations
+- **9.20/10 CGPA** in Computer Science and Engineering
+
+## `$ git stats`
+
+<table><tr>
+<td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=suyashcsecore&show_icons=true&hide_border=true&bg_color=0c131a&text_color=eff7ff&title_color=57e6ae&icon_color=57e6ae"><img width="100%" src="https://github-readme-stats.shion.dev/api?username=suyashcsecore&show_icons=true&hide_border=true&bg_color=f5faf9&text_color=112639&title_color=007854&icon_color=007854" alt="GitHub stats"></picture></td>
+<td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=suyashcsecore&layout=compact&hide_border=true&bg_color=0c131a&text_color=eff7ff&title_color=57e6ae&icon_color=57e6ae"><img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=suyashcsecore&layout=compact&hide_border=true&bg_color=f5faf9&text_color=112639&title_color=007854&icon_color=007854" alt="Top languages"></picture></td>
+</tr><tr>
+<td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=suyashcsecore&hide_border=true&background=0c131a&ring=57e6ae&fire=57e6ae&currStreakLabel=57e6ae&sideLabels=eff7ff&sideNums=eff7ff&currStreakNum=eff7ff&dates=eff7ff"><img width="100%" src="https://streak-stats.demolab.com/?user=suyashcsecore&hide_border=true&background=f5faf9&ring=007854&fire=007854&currStreakLabel=007854&sideLabels=112639&sideNums=112639&currStreakNum=112639&dates=112639" alt="Contribution streak"></picture></td>
+<td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=suyashcsecore&area=true&hide_border=true&bg_color=0c131a&color=eff7ff&line=57e6ae&point=eff7ff&area_color=57e6ae"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suyashcsecore&area=true&hide_border=true&bg_color=f5faf9&color=112639&line=007854&point=112639&area_color=007854" alt="Activity graph"></picture></td>
+</tr></table>
+
+<p align="center">
+<a href="https://leetcode.com/u/Suyash_cse_core/"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Suyash_cse_core?theme=dark&ext=heatmap">
+<img src="https://leetcard.jacoblin.cool/Suyash_cse_core?theme=light&ext=heatmap" alt="Suyash's LeetCode stats and heatmap">
+</picture></a>
+</p>
+
+## `$ ./snake`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/output/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" alt="Snake moving across Suyash’s GitHub contribution calendar" src="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
-# 📊 GitHub Stats
+## `$ contact --all`
 
-![](https://github-readme-stats.shion.dev/api?username=suyashcsecore&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com?user=suyashcsecore&theme=tokyonight&hide_border=true)
+Have a project in mind? [Email me](mailto:suyashcsecore@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/suyashmishra2006).
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=suyashcsecore&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+[GitHub](https://github.com/suyashcsecore) · [LeetCode](https://leetcode.com/u/Suyash_cse_core/) · [YouTube](https://youtube.com/@BlazygonX) · [Instagram](https://instagram.com/suyash_bx7)
 
-# 📊 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyashcsecore&theme=tokyo-night&hide_border=true&area=true"/>
-
-</p>
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-![](https://komarev.com/ghpvc/?username=suyashcsecore&label=Profile%20Views&style=for-the-badge&color=0e75b6)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img width="100%" src="assets/footer-light.svg" alt="Thanks for stopping by.">
+</picture>
