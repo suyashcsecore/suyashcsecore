@@ -1,0 +1,36 @@
+name: Profile analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '42 2 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile-analytics.yml'
+      - 'scripts/profile_stats.py'
+permissions:
+  contents: write
+concurrency: profile-analytics
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Build public activity dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_stats.py
+      - name: Publish dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh public profile analytics"
+          gh auth setup-git
+          git push origin HEAD:"${{ github.event.repository.default_branch }}"
