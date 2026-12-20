@@ -10,11 +10,19 @@
 <img src="https://komarev.com/ghpvc/?username=suyashcsecore&style=flat-square&color=14755C&label=visitors" alt="Profile visits">
 </p>
 
+<p align="center">
+  <a href="#-ls-projects--featured-work">Projects</a>　·　<a href="#-cat-stacktxt--tech-stack">Stack</a>　·　<a href="#-git-log---oneline">Experience</a>　·　<a href="#-git-stats--github-analytics">Analytics</a>　·　<a href="#-contact---all">Contact</a>
+</p>
+
 ## `$ whoami`
 
 I’m **Suyash Mishra**, a B.Tech CSE student at KIIT in Bhubaneswar, graduating in 2028. I build web apps with TypeScript and the MERN stack. My recent work combines document translation, computer vision and interactive maps to help people settling in Japan.
 
-I practice DSA in Java, teach AWS workshops at E Labs, and edit videos for GDG KIIT.
+Outside my projects, I practice algorithms in Java and edit videos for GDG KIIT.
+
+## `$ git shortlog` · Engineering highlights
+
+<img width="100%" src="assets/impact.svg" alt="15+ rental API endpoints, 60% smaller Wheelio image payloads and 100+ AWS workshop attendees">
 
 ## `$ ls projects/` · Featured work
 
@@ -37,11 +45,35 @@ We built this guide for KIIT students moving to Japan for study or work. Alongsi
 
 `React` · `Node.js` · `Express` · `MongoDB` · `Clerk` · `Gemini` · `Groq`
 
+<details>
+<summary><b>Under the hood · How a medical PDF gets translated</b></summary>
+
+<img width="100%" src="assets/translation.svg" alt="PDF-Parse extracts text from a medical PDF and Gemini translates it for the reader.">
+
+I split the work into two steps. PDF-Parse reads the text across pages, then Gemini structures and translates it. That separation makes it easier to check whether a missing passage was lost during extraction or translation.
+
+[Explore the source](https://github.com/suyashcsecore/Konnichiwa_Japan) · [Try the app](https://konnichiwa-japan-full.vercel.app/)
+
+</details>
+
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
 
 Customers can reserve cars while fleet owners track availability and revenue. I added checks to prevent overlapping bookings and reduced image payloads by **60%** with ImageKit.
 
 `React` · `Express` · `MongoDB` · `JWT` · `ImageKit`
+
+<details>
+<summary><b>Under the hood · What counts as a double booking?</b></summary>
+
+<img width="100%" src="assets/booking.svg" alt="For a car booked from 10 to noon, an 11 to 1 request overlaps, while a 1 to 3 request is free.">
+
+For the same car, a request from **11 AM to 1 PM** conflicts with a **10 AM to noon** rental even though the start times differ. I check the requested time range against existing bookings.
+
+A separate performance win came from the vehicle photos. I used Multer for uploads and ImageKit for compression, reducing image payloads by **60%**.
+
+[Explore the source](https://github.com/suyashcsecore/wheelio_1) · [Try the app](https://wheelio-frontend.vercel.app/)
+
+</details>
 
 ## `$ cat stack.txt` · Tech stack
 
@@ -72,6 +104,13 @@ Customers can reserve cars while fleet owners track availability and revenue. I 
 
 </details>
 
+## `$ ls community/` · Beyond code
+
+| Community | My contribution |
+| --- | --- |
+| **E Labs KIIT** | As cloud computing assistant lead, I ran hands-on AWS workshops for 100+ students. |
+| **GDG KIIT** | I worked on video, media and outreach for *Breaking an LLM*, which drew 5,000+ registrations. |
+
 ## `$ cat highlights.txt`
 
 - **6th of 80+ teams** at Kaun Banega Codepati with Team NovaStrike
@@ -99,7 +138,7 @@ Customers can reserve cars while fleet owners track availability and revenue. I 
 
 ## `$ contact --all`
 
-Have a project in mind? [Email me](mailto:suyashcsecore@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/suyashmishra2006).
+Working on a developer tool, an AI feature or a cloud workshop? [Email me](mailto:suyashcsecore@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/suyashmishra2006).
 
 [GitHub](https://github.com/suyashcsecore) · [YouTube](https://youtube.com/@BlazygonX) · [Instagram](https://instagram.com/suyash_bx7)
 
