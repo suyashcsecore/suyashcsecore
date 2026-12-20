@@ -22,13 +22,18 @@ Outside my projects, I practice algorithms in Java and edit videos for GDG KIIT.
 
 ## `$ git shortlog` · Engineering highlights
 
-<img width="100%" src="assets/impact.svg" alt="15+ rental API endpoints, 60% smaller Wheelio image payloads and 100+ AWS workshop attendees">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/impact-still.svg">
+  <img width="100%" src="assets/impact.svg?v=e80faa8" alt="15+ rental API endpoints, 60% smaller Wheelio image payloads and 100+ AWS workshop attendees">
+</picture>
 
 ## `$ ls projects/` · Featured work
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/japan-dark.svg">
-  <img src="assets/japan-light.svg" width="100%" alt="Mount Fuji at sunrise with a train crossing the foreground">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/japan-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/japan-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/japan-dark.svg?v=e80faa8">
+  <img src="assets/japan-light.svg?v=e80faa8" width="100%" alt="Mount Fuji at sunrise with a train crossing the foreground">
 </picture>
 
 ### [Konnichiwa Japan](https://github.com/suyashcsecore/Konnichiwa_Japan) · [Live demo ↗](https://konnichiwa-japan-full.vercel.app/)
@@ -48,7 +53,10 @@ We built this guide for KIIT students moving to Japan for study or work. Alongsi
 <details>
 <summary><b>Under the hood · How a medical PDF gets translated</b></summary>
 
-<img width="100%" src="assets/translation.svg" alt="PDF-Parse extracts text from a medical PDF and Gemini translates it for the reader.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/translation-still.svg">
+  <img width="100%" src="assets/translation.svg?v=e80faa8" alt="PDF-Parse extracts text from a medical PDF and Gemini translates it for the reader.">
+</picture>
 
 I split the work into two steps. PDF-Parse reads the text across pages, then Gemini structures and translates it. That separation makes it easier to check whether a missing passage was lost during extraction or translation.
 
@@ -56,7 +64,10 @@ I split the work into two steps. PDF-Parse reads the text across pages, then Gem
 
 </details>
 
-<img width="100%" src="assets/wheelio-night.svg" alt="A mint coupe driving past a city skyline at dusk">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-night-still.svg">
+  <img width="100%" src="assets/wheelio-night.svg?v=e80faa8" alt="A mint coupe driving past a city skyline at dusk">
+</picture>
 
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
 
@@ -67,7 +78,10 @@ Customers can reserve cars while fleet owners track availability and revenue. I 
 <details>
 <summary><b>Under the hood · What counts as a double booking?</b></summary>
 
-<img width="100%" src="assets/booking.svg" alt="For a car booked from 10 to noon, an 11 to 1 request overlaps, while a 1 to 3 request is free.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/booking-still.svg">
+  <img width="100%" src="assets/booking.svg?v=e80faa8" alt="For a car booked from 10 to noon, an 11 to 1 request overlaps, while a 1 to 3 request is free.">
+</picture>
 
 For the same car, a request from **11 AM to 1 PM** conflicts with a **10 AM to noon** rental even though the start times differ. I check the requested time range against existing bookings.
 
