@@ -30,12 +30,24 @@ Open to internships, collaborations, and meaningful conversations around technol
 
 Outside my projects, I practice algorithms in Java and edit videos for GDG KIIT.
 
-## `$ git shortlog` · Engineering highlights
+## `$ jshell` · Catch the bug 🐛
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/impact-still.svg?v=verified2">
-  <img width="100%" src="assets/impact.svg?v=verified2" alt="15+ REST endpoints at Unified Mentor, WebP vehicle images in Wheelio and 100+ peers at AWS workshops">
-</picture>
+I wanted to close issue **#1**. Which issue did I actually close?
+
+```java
+var openIssues = new ArrayList<>(List.of(1, 42, 99));
+openIssues.remove(1);
+System.out.println(openIssues);
+```
+
+<details>
+<summary><b>Reveal the output and the one-line fix</b></summary>
+
+**Issue #42 disappeared.** The output is `[1, 99]`. Java treats the primitive `int` as a zero-based index, so `remove(1)` removes the second item.
+
+To remove issue #1 by value, use `openIssues.remove(Integer.valueOf(1))` instead. That leaves `[42, 99]`.
+
+</details>
 
 ## `$ ls projects/` · Featured work
 
