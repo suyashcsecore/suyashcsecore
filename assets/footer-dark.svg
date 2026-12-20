@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 68" font-family="DejaVu Sans Mono,monospace"><rect width="960" height="68" rx="16" fill="#0c131a"/><text x="30" y="41" fill="#57e6ae" font-size="18" font-weight="400">~/profile $ exit</text><text x="630" y="41" fill="#9db4c4" font-size="18" font-weight="400">Thanks for stopping by.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 68" font-family="DejaVu Sans Mono,monospace"><rect width="960" height="68" rx="16" fill="#0c131a"/><text x="30" y="41" fill="#57e6ae" font-size="18" font-weight="400">~/profile $ exit</text><text x="630" y="41" fill="#9db4c4" font-size="18" font-weight="400">Thanks for stopping by.</text><style>
+ @keyframes train {from{transform:translateX(-450px)}to{transform:translateX(990px)}}
+ @keyframes drift {50%{transform:translateX(45px)}}
+ @keyframes rise {50%{transform:translateY(-12px)}}
+ @keyframes glow {50%{opacity:.32}}
+ @keyframes slide {from{transform:translateX(-960px)}to{transform:translateX(960px)}}
+ @media (prefers-reduced-motion:no-preference){
+ .rail{animation:train 14s linear infinite -6s}
+ .cloud{animation:drift 19s ease-in-out infinite}
+ .sun{animation:rise 16s ease-in-out infinite}
+ .pulse{animation:glow 4s ease-in-out infinite}
+ .scan{animation:slide 8s ease-in-out infinite}
+ }</style><rect class="scan" x="300" y="1" width="360" height="3" rx="1" fill="#59e7b0" opacity=".75"/></svg>
