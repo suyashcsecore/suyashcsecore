@@ -84,8 +84,8 @@ The [PDF controller](https://github.com/suyashcsecore/Konnichiwa_Japan/blob/main
 </details>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-apex-still.svg">
-  <img width="100%" src="assets/wheelio-apex.svg" alt="A blue sports coupe drives through a tunnel lit by cyan and red lights">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-coast-still.svg">
+  <img width="100%" src="assets/wheelio-coast.svg" alt="A blue coupe follows a coastal road at sunset, with hills and a lighthouse across the water">
 </picture>
 
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
