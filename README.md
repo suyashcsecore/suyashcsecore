@@ -196,19 +196,17 @@ I built a single-page application with React, TypeScript, Vite, and Tailwind CSS
 <details>
 <summary>How to read the numbers</summary>
 
+The top cards use GitHub’s contribution calendar and language byte counts across my public non-fork repositories. Streaks cover the last 365 days. An empty day today keeps yesterday’s streak open until the day ends. The ring around active days shows the fraction of days with contributions.
+
 A daily workflow is scheduled for 02:42 UTC. It covers public repositories I own and excludes forks. The chart groups those repositories by creation month over the last 12 calendar months, including the current month so far. Language counts use each repository’s primary language.
 
 The 7, 30 and 90 day figures count distinct repositories with a push in each period. They include automated updates, and the periods overlap.
 
 </details>
 
-<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/refs/heads/main/assets/activity.svg?v=span-chart" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity, plus creation-to-push spans"></a>
+<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/main/assets/activity.svg?dashboard=weekly365" alt="GitHub contributions, language percentages, current and longest streaks, daily activity, public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity, plus creation-to-push spans"></a>
 
 
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=suyashcsecore&hide_border=true&background=0c131a&ring=57e6ae&fire=57e6ae&currStreakLabel=57e6ae&sideLabels=eff7ff&sideNums=eff7ff&currStreakNum=eff7ff&dates=eff7ff"><img width="560" src="https://streak-stats.demolab.com/?user=suyashcsecore&hide_border=true&background=f5faf9&ring=007854&fire=007854&currStreakLabel=007854&sideLabels=112639&sideNums=112639&currStreakNum=112639&dates=112639" alt="Contribution streak"></picture>
-</p>
 
 ## `$ ./snake`
 
