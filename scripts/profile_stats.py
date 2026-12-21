@@ -11,7 +11,7 @@ def get(path):
 
 def render(repos, today):
     mint,blue,amber,white,muted='#60e8bd','#80c7ff','#ffca88','#f4f8ff','#aec2d8'
-    s=['''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1040" viewBox="0 0 960 1040" font-family="DejaVu Sans Mono, monospace">
+    s=['''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1536" viewBox="0 0 960 1536" font-family="DejaVu Sans Mono, monospace">
     <defs><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#61eac2"/><stop offset="1" stop-color="#287b94"/></linearGradient></defs>
     <style>
     @keyframes reveal{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -28,6 +28,72 @@ def render(repos, today):
         s.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" fill="{c}" font-weight="{weight}">{html.escape(str(v))}</text>')
     def limited(v,n):
         return v if len(v)<=n else v[:n-1]+'…'
+    query = '''query($login:String!){user(login:$login){contributionsCollection{
+      totalCommitContributions totalPullRequestContributions totalIssueContributions
+      totalRepositoriesWithContributedCommits contributionCalendar{weeks{contributionDays{date contributionCount}}}
+    }}}'''
+    req = urllib.request.Request('https://api.github.com/graphql',
+        data=json.dumps(dict(query=query, variables=dict(login=owner))).encode(),
+        headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'})
+    with urllib.request.urlopen(req,timeout=30) as response:
+        stats=json.load(response)['data']['user']['contributionsCollection']
+    days=[d['contributionCount'] for week in stats['contributionCalendar']['weeks'] for d in week['contributionDays']][-365:]
+    sizes=Counter()
+    for repo in repos:
+        sizes.update(get('repos/'+repo['full_name']+'/languages'))
+    for x in [0,486]:
+        for y in [0,247]:
+            box(x,y,474,235,'#0d1726',16)
+    txt(22,36,'Suyash Mishra · GitHub',21,mint,weight=700)
+    for i,(key,label) in enumerate([('totalCommitContributions','Commits'),('totalPullRequestContributions','Pull requests'),('totalIssueContributions','Issues opened'),('totalRepositoriesWithContributedCommits','Repos with commits')]):
+        txt(22,76+i*32,label,16,white)
+        txt(259,76+i*32,stats[key],18,blue,'end',700)
+    txt(22,211,'Past year',15)
+    def ring(cx,cy,r,n,share):
+        s.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#243854" stroke-width="7"/><circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{mint}" stroke-width="7" pathLength="100" stroke-dasharray="{100*share} 100" transform="rotate(-90 {cx} {cy})"/>')
+        txt(cx,cy+9,n,26,white,'middle',700)
+    ring(365,116,53,sum(bool(n) for n in days),sum(bool(n) for n in days)/len(days))
+    txt(365,202,'Active days',15,mint,'middle')
+    txt(508,36,'Most used languages',21,mint,weight=700)
+    colors=[blue,'#ff956e','#ffdf69','#b399ff',mint,'#ee90bd']
+    items=sizes.most_common(6)
+    if len(sizes)>6: items=items[:5]+[('Other',sum(sizes.values())-sum(v for _,v in items[:5]))]
+    x=508
+    for i,(name,num) in enumerate(items):
+        share=num/sum(sizes.values())
+        width=430*share
+        box(x,59,width,13,colors[i],1,'meter')
+        x+=width
+        left=508+218*(i%2)
+        y=108+37*(i//2)
+        box(left,y-10,10,10,colors[i],5)
+        txt(left+16,y,limited(name,14),14,white)
+        txt(left+206,y,f'{share:.1%}',14,colors[i],'end')
+    txt(508,216,'By code bytes · public non-forks',14)
+    longest=run=0
+    for n in days:
+        run=run+1 if n else 0
+        longest=max(longest,run)
+    current=0
+    for n in reversed(days if days[-1] else days[:-1]):
+        if not n: break
+        current+=1
+    txt(22,284,'Contributions · 365 days',20,mint,weight=700)
+    ring(237,360,43,current,current/max(1,longest))
+    for x,n,label in [(82,sum(days),'Total'),(237,None,'Current streak'),(392,longest,'Longest streak')]:
+        if n is not None: txt(x,370,n,29,white,'middle',700)
+        txt(x,439,label,15,mint if n is None else muted,'middle')
+    recent=days[-30:]
+    txt(508,284,'Daily contributions',20,mint,weight=700)
+    txt(936,284,'30 days',15,blue,'end')
+    peak=max(recent)
+    txt(508,318,f'{sum(recent)} total   /   {peak} peak',16,white)
+    for i,n in enumerate(recent):
+        h=98*n/max(1,peak)
+        box(509+i*14.3,438-h,10,max(h,2),mint if n else '#37485f',3,'column',i*.02)
+    txt(508,465,(today-datetime.timedelta(days=29)).isoformat(),14)
+    txt(936,465,today.isoformat(),14,muted,'end')
+    s.append('<g transform="translate(0 496)">')
     box(0,0,960,1040,'#0b131e',18)
     box(28,26,11,11,mint,6,'beacon')
     txt(53,38,'PUBLIC REPOSITORIES   /   FORKS EXCLUDED',17,mint)
@@ -91,7 +157,7 @@ def render(repos, today):
         txt(492,851+i*37,limited(r['name'],30),16,white)
         txt(930,851+i*37,f'{span(r)} days',16,amber,'end')
     txt(28,1012,'Elapsed time includes gaps between pushes and automated updates.',15,muted)
-    return ''.join(s)+'</svg>'
+    return ''.join(s)+'</g></svg>'
 
 if __name__=='__main__':
     owner=os.environ['GITHUB_REPOSITORY_OWNER']
