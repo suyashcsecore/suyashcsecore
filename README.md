@@ -176,7 +176,7 @@ I built a single-page application with React, TypeScript, Vite, and Tailwind CSS
 
 ## `$ git stats` · GitHub analytics
 
-**How long do I keep working on a project?** The bottom chart groups repositories by the time between creation and the latest push, then lists the four longest spans. A long span can include quiet months and automated updates.
+**How much time passes between creation and the latest push?** The bottom chart groups repositories by the time between creation and the latest push, then lists the four longest spans. A long span can include quiet months and automated updates.
 
 [Dashboard runs](https://github.com/suyashcsecore/suyashcsecore/actions/workflows/profile-analytics.yml) · [How the chart is built](https://github.com/suyashcsecore/suyashcsecore/blob/main/scripts/profile_stats.py)
 
@@ -189,7 +189,7 @@ The 7, 30 and 90 day figures count distinct repositories with a push in each per
 
 </details>
 
-<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="./assets/activity.svg?v=spans1" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity, plus creation-to-push spans"></a>
+<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="https://raw.githubusercontent.com/suyashcsecore/suyashcsecore/refs/heads/main/assets/activity.svg?v=span-chart" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity, plus creation-to-push spans"></a>
 
 
 
