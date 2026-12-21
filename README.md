@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/portrait-still-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-still-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-pixel-dark.svg">
-  <img width="100%" src="assets/portrait-pixel-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/mac-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mac-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mac-zsh-dark.svg">
+  <img width="100%" src="assets/mac-zsh-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
 </picture>
 
 <p align="center">
@@ -18,19 +18,9 @@
 
 ## `$ whoami`
 
-I’m **Suyash Mishra**, a B.Tech student in Computer Science and Engineering at KIIT, Bhubaneswar (Class of 2028). I am a Computer Science Engineering student with a passion for building technology that solves real-world problems. Currently, I am focused on Full-Stack Web Development, Artificial Intelligence, and Machine Learning, while strengthening my foundation in Data Structures & Algorithms in Java, Object-Oriented Programming, and Software Engineering.
+I’m **Suyash Mishra**, a B.Tech CSE student at **KIIT, Bhubaneswar (Class of 2028)**. I build full-stack apps with React and Node.js, explore machine learning and NLP in Python, and practice algorithms in Java.
 
-I have experience working with C, C++, Java, Python, JavaScript, HTML, CSS, React, Node.js, Express.js, MongoDB, SQL, Git, and GitHub. In AI/ML, I have hands-on experience with NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn, along with concepts in supervised and unsupervised learning, data preprocessing, exploratory data analysis, and data visualization. I am also exploring Machine Learning (ML), Deep Learning (DL), and Natural Language Processing (NLP), including neural networks, text processing, and building intelligent, data-driven applications using Python.
-
-Through academic and personal projects, I have developed practical knowledge of full-stack web development, REST APIs, JWT authentication, database integration, and responsive web applications. I enjoy building projects that combine intuitive user experiences with practical functionality, ranging from modern web applications to AI-powered solutions, machine learning models, and NLP-based applications.
-
-Beyond academics, I actively participate in technical communities and events through organizations such as Google Developer Groups KIIT and E Labs KIIT. These experiences have helped me develop teamwork, leadership, communication, and problem-solving skills alongside my technical growth.
-
-I am continuously learning and building in Web Development, AI/ML, NLP, Deep Learning, DSA, and Software Engineering, with a focus on gaining practical experience through hands-on projects, experimentation, and continuous learning.
-
-Open to internships, collaborations, and meaningful conversations around technology, software development, Artificial Intelligence, Machine Learning, Deep Learning, and Natural Language Processing.
-
-Outside my projects, I practice algorithms in Java and edit videos for GDG KIIT.
+At KIIT, I lead AWS workshops with **E Labs** and edit videos for **GDG KIIT**. I’m open to **internships and collaborations** in web development and AI/ML.
 
 ## `$ jshell` · Catch the bug 🐛
 
