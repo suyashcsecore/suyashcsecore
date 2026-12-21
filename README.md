@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/mac-still-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mac-still-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mac-zsh-dark.svg">
-  <img width="100%" src="assets/mac-zsh-light.svg" alt="Suyash Mishra • Full-stack Web Development, AI and AWS">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/sm-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sm-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sm-zsh-dark.svg">
+  <img width="100%" src="assets/sm-zsh-light.svg" alt="SM monogram and macOS-style terminal for Suyash Mishra, full-stack development, AI and AWS">
 </picture>
 
 <p align="center">
@@ -13,14 +13,16 @@
 </p>
 
 <p align="center">
-  <a href="#-ls-projects--featured-work">Projects</a>　·　<a href="#-cat-stacktxt--tech-stack">Stack</a>　·　<a href="#-git-log---oneline">Experience</a>　·　<a href="#-git-stats--github-analytics">Analytics</a>　·　<a href="#-contact---all">Contact</a>
+  <a href="#-ls-projects--featured-work">Projects</a>　·　<a href="#-cat-stacktxt--tech-stack">Stack</a>　·　<a href="#-git-log---oneline--professional-experience">Experience</a>　·　<a href="#-git-stats--github-analytics">Analytics</a>　·　<a href="#-contact---all">Contact</a>
 </p>
 
-## `$ whoami`
+## `$ whoami` · Professional summary
 
-I’m **Suyash Mishra**, a B.Tech CSE student at **KIIT, Bhubaneswar (Class of 2028)**. I build full-stack apps with React and Node.js, explore machine learning and NLP in Python, and practice algorithms in Java.
+I’m **Suyash Mishra**, a B.Tech Computer Science and Engineering student at **KIIT, Bhubaneswar (2024–2028)**. I specialize in **full-stack web development (MERN and TypeScript), AI/ML, and cloud computing**. I build responsive interfaces, REST APIs, and JWT-based authentication systems.
 
-At KIIT, I lead AWS workshops with **E Labs** and edit videos for **GDG KIIT**. I’m open to **internships and collaborations** in web development and AI/ML.
+My work spans machine learning, NLP, and deep learning. I practice data structures and algorithms in Java. During two internships, I built vehicle rental APIs and an NLP recommendation system. My team placed **34th among 575+ teams** in KIIT’s internal selection for Smart India Hackathon 2026.
+
+I lead AWS workshops at E Labs KIIT, edit videos for GDG KIIT, and welcome **internships and collaborations** in software engineering and AI/ML.
 
 ## `$ jshell` · Catch the bug 🐛
 
@@ -54,13 +56,16 @@ To remove issue #1 by value, use `openIssues.remove(Integer.valueOf(1))` instead
 
 **34th out of 575+ teams** · Smart India Hackathon 2026, KIIT internal selection · Team TechTitans
 
-We built this guide for KIIT students moving to Japan for study or work. Alongside Japanese lessons and paperwork guides, it helps students handle three everyday tasks.
+We built a relocation platform for KIIT students preparing to study or work in Japan. I connected the React interface to a modular Node.js and Express backend with MongoDB. Clerk handles sign-in and session management.
 
-| Task | How it works |
+| Feature | What I built |
 | --- | --- |
-| Understand a medical report | Generate an English summary and a Japanese translation of that summary from a text-based PDF. |
-| Find a hospital | Search OpenStreetMap data for hospitals and open a selected location in Google Maps. |
-| Sort household waste | Take a photo and get a sorting suggestion from a Qwen model via Groq. |
+| Smart Garbage Assistant | A Qwen vision model on Groq classifies waste from a photo and suggests how to sort it. |
+| Medical reports | The app extracts text from multi-page PDFs, then uses Gemini to summarize the report in English and translate the summary into Japanese. |
+| Hospital Finder | Nominatim locates a place in Japan. The Overpass API finds nearby hospitals using OpenStreetMap data. Users can open a result in Google Maps. |
+| Cultural learning | Interactive games built with React, Tailwind CSS and Framer Motion help students practice everyday customs. |
+
+**Hackathon results** · Our waste classifier returned results in under **1.2 seconds per query** in the hackathon build. We used Antigravity to prototype API integrations and estimated a **40% reduction** in MVP development time during the sprint.
 
 `React` · `Node.js` · `Express` · `MongoDB` · `Clerk` · `Gemini` · `Groq`
 
@@ -79,15 +84,19 @@ The [PDF controller](https://github.com/suyashcsecore/Konnichiwa_Japan/blob/main
 </details>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-neon-still.svg">
-  <img width="100%" src="assets/wheelio-neon.svg" alt="A mint coupe passes neon towers and streetlights on a rain-soaked road">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-apex-still.svg">
+  <img width="100%" src="assets/wheelio-apex.svg" alt="A blue sports coupe drives through a tunnel lit by cyan and red lights">
 </picture>
 
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
 
-Customers can request cars for specific dates. Fleet owners can manage their listings and see revenue from confirmed bookings. I built date-overlap checks and optimized car photos with ImageKit.
+I built a **full-stack car rental platform** with separate customer and fleet-owner portals. Customers search available vehicles and manage bookings. Owners manage listings, review requests, and track revenue from confirmed bookings.
 
-`React` · `Express` · `MongoDB` · `JWT` · `ImageKit`
+- **Booking API** — Express middleware protects routes with JWT authentication. The server checks pickup and return dates against existing bookings for the same car.
+- **Data and media** — Mongoose models connect users, vehicles, and bookings. Multer handles uploads, and ImageKit serves optimized WebP photos. The project’s reported reduction in image payload size was **60%**.
+- **Frontend** — React Context and custom hooks manage shared state. Tailwind CSS and Motion power the responsive interface and transitions.
+
+`React` · `Node.js` · `Express` · `MongoDB` · `Tailwind CSS` · `JWT` · `ImageKit`
 
 <details>
 <summary><b>Under the hood · What counts as a double booking?</b></summary>
@@ -118,32 +127,35 @@ I used Multer for uploads. The [image transformations](https://github.com/suyash
 <tr><td width="165"><b>Design &amp; video</b></td><td><img src="https://skillicons.dev/icons?i=figma,ae&theme=dark" width="92" alt="Figma · After Effects"><br><sub>Figma · After Effects · Canva · Video editing at GDG KIIT</sub></td></tr>
 </table>
 
-## `$ git log --oneline`
+## `$ git log --oneline` · Professional experience
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
   <img width="100%" src="assets/timeline-light.svg" alt="Career timeline">
 </picture>
 
-<details><summary>Read experience as text</summary>
+### Unified Mentor Pvt. Ltd. · Full Stack Web Development Intern
 
-- **Jun–Jul 2026 · KIIT Kareer School** — Built an NLP recommendation system as an AI/ML summer intern at KIIT School of Computer Applications.
-- **May–Aug 2026 · Unified Mentor Pvt. Ltd.** — Built 15+ REST endpoints for vehicle rentals as a remote full-stack web development intern.
-- **Mar 2026–present · E Labs KIIT** — Led AWS workshops for 100+ students as cloud computing assistant lead.
-- **Jan 2026–present · GDG KIIT** — Handled media and outreach for *Breaking an LLM* (5,000+ registrations).
+**May–August 2026** · Remote · Gurugram, Haryana
 
-</details>
+I developed **15+ REST endpoints** for concurrent customer bookings and fleet operations using the MERN stack. I implemented role-based access control, JWT session validation, and bcrypt password hashing. API query response times improved by **25%** during the internship.
+
+### KIIT Kareer School · AI/ML Summer Intern
+
+**June–July 2026** · KIIT School of Computer Applications (KSCA), Bhubaneswar
+
+I built a single-page application with React, TypeScript, Vite, and Tailwind CSS. It renders PDFs in the browser, extracts skills from résumé text using NLP, and combines recommendations with a conversational interface to build personalized career roadmaps.
 
 ## `$ ls community/` · Beyond code
 
 | Community | My contribution |
 | --- | --- |
-| **E Labs KIIT** | As cloud computing assistant lead, I ran hands-on AWS workshops for 100+ students. |
-| **GDG KIIT** | I worked on media and outreach for *Breaking an LLM*, which drew 5,000+ registrations. |
+| **E Labs KIIT** | **Assistant Lead, Cloud Computing** · March 2026–present. I led hands-on AWS infrastructure workshops for 100+ peers. |
+| **GDG KIIT** | **Organizing Committee** · January 2026–present. I handled media and outreach for *Breaking an LLM*, which drew 5,000+ registrations. |
 
 ## `$ cat highlights.txt`
 
-- **6th out of 80+ teams** at Kaun Banega Codepati 2026 with Team NovaStrike
+- **6th out of 80+ teams** at Kaun Banega Codepati 2026 (Kinetex Lab × Notion). Team NovaStrike received a Certificate of Excellence and a medal.
 - **AWS Academy Graduate** in Cloud Foundations
 
 ## `$ git stats` · GitHub analytics
