@@ -1,8 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/sm-still-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sm-still-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sm-zsh-dark.svg">
-  <img width="100%" src="assets/sm-zsh-light.svg" alt="SM monogram and macOS-style terminal for Suyash Mishra, full-stack development, AI and AWS">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sm-horizon-still.svg">
+  <img width="100%" src="assets/sm-horizon.svg" alt="Suyash Mishra · KIIT CSE 2028 · Bhubaneswar · Full-stack web and AI/ML · Open to internships and collaborations">
 </picture>
 
 <p align="center">
@@ -18,28 +16,36 @@
 
 ## `$ whoami` · Professional summary
 
-I’m **Suyash Mishra**, a B.Tech Computer Science and Engineering student at **KIIT, Bhubaneswar (2024–2028)**. I specialize in **full-stack web development (MERN and TypeScript), AI/ML, and cloud computing**. I build responsive interfaces, REST APIs, and JWT-based authentication systems.
+I’m **Suyash Mishra**, a B.Tech Computer Science and Engineering student at **KIIT, Bhubaneswar (Class of 2028)**. I build full-stack web apps and explore AI and machine learning. Two problems I’ve worked on are preventing double bookings in Wheelio and helping students read medical reports in another language through Konnichiwa Japan.
 
-My work spans machine learning, NLP, and deep learning. I practice data structures and algorithms in Java. During two internships, I built vehicle rental APIs and an NLP recommendation system. My team placed **34th among 575+ teams** in KIIT’s internal selection for Smart India Hackathon 2026.
+I use **React, Node.js, Express and MongoDB** to build responsive interfaces and REST APIs with JWT authentication. In **Python**, I clean and visualize data, train models with scikit-learn and experiment with neural networks and natural language processing.
 
-I lead AWS workshops at E Labs KIIT, edit videos for GDG KIIT, and welcome **internships and collaborations** in software engineering and AI/ML.
+I practice data structures, algorithms and object-oriented design in **Java**, run cloud workshops with **E Labs KIIT** and edit videos for **GDG KIIT**.
 
-## `$ jshell` · Catch the bug 🐛
+**Open to internships and collaborations** in software engineering and AI/ML. [Get in touch ↗](mailto:suyashcsecore@gmail.com)
 
-I wanted to close issue **#1**. Which issue did I actually close?
+## `$ jshell` · Can you book the car?
+
+A Wheelio rental covers June 10 through June 12, **including the return day**. Which of these three requests can we accept for the same car? Try this in JShell.
 
 ```java
-var openIssues = new ArrayList<>(List.of(1, 42, 99));
-openIssues.remove(1);
-System.out.println(openIssues);
+boolean available(int start, int end) {
+    return end < 10 || start > 12;
+}
+
+available(8, 10)
+available(9, 14)
+available(13, 15)
 ```
 
 <details>
-<summary><b>Reveal the output and the one-line fix</b></summary>
+<summary><b>See the results and the edge case</b></summary>
 
-**Issue #42 disappeared.** The output is `[1, 99]`. Java treats the primitive `int` as a zero-based index, so `remove(1)` removes the second item.
+Only **June 13–15** is available. JShell returns `false`, `false`, then `true`.
 
-To remove issue #1 by value, use `openIssues.remove(Integer.valueOf(1))` instead. That leaves `[42, 99]`.
+June 8–10 shares one day with the rental. June 9–14 surrounds the entire rental, so checking whether either requested date falls inside June 10–12 would miss the conflict.
+
+For valid date ranges, a request is free only if it **ends before** the rental starts or **starts after** it ends. [See Wheelio’s booking controller ↗](https://github.com/suyashcsecore/wheelio_1/blob/main/server/controllers/bookingController.js)
 
 </details>
 
@@ -116,6 +122,14 @@ I used Multer for uploads. The [image transformations](https://github.com/suyash
 
 ## `$ cat stack.txt` · Tech stack
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-studio-still.svg">
+  <img width="100%" src="assets/stack-studio.svg" alt="Languages, frontend, backend, databases, AI and cloud tools. Expand below for the full stack.">
+</picture>
+
+<details>
+<summary><b>All technologies, libraries and creative tools</b></summary>
+
 <table>
 <tr><td width="165"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp,bash&theme=dark" width="322" alt="Java · Python · JavaScript · TypeScript · C · C++ · Bash"><br><sub>Java · Python · JavaScript · TypeScript · C · C++ · Bash · SQL · Markdown</sub></td></tr>
 <tr><td width="165"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind,html,css&theme=dark" width="276" alt="React · Redux · Vite · Tailwind · HTML · CSS"><br><sub>React · Redux · Vite · Tailwind · HTML · CSS · Axios · React Router · Context API · React Hook Form · Framer Motion</sub></td></tr>
@@ -126,6 +140,8 @@ I used Multer for uploads. The [image transformations](https://github.com/suyash
 <tr><td width="165"><b>Developer tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" width="184" alt="Git · GitHub · Postman · VS Code"><br><sub>Git · GitHub · Postman · VS Code · API testing · Bash scripting</sub></td></tr>
 <tr><td width="165"><b>Design &amp; video</b></td><td><img src="https://skillicons.dev/icons?i=figma,ae&theme=dark" width="92" alt="Figma · After Effects"><br><sub>Figma · After Effects · Canva · Video editing at GDG KIIT</sub></td></tr>
 </table>
+
+</details>
 
 ## `$ git log --oneline` · Professional experience
 
@@ -160,6 +176,8 @@ I built a single-page application with React, TypeScript, Vite, and Tailwind CSS
 
 ## `$ git stats` · GitHub analytics
 
+**How long do I keep working on a project?** The bottom chart groups repositories by the time between creation and the latest push, then lists the four longest spans. A long span can include quiet months and automated updates.
+
 [Dashboard runs](https://github.com/suyashcsecore/suyashcsecore/actions/workflows/profile-analytics.yml) · [How the chart is built](https://github.com/suyashcsecore/suyashcsecore/blob/main/scripts/profile_stats.py)
 
 <details>
@@ -171,7 +189,7 @@ The 7, 30 and 90 day figures count distinct repositories with a push in each per
 
 </details>
 
-<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="./assets/activity.svg" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity"></a>
+<a href="https://github.com/suyashcsecore?tab=repositories"><img width="100%" src="./assets/activity.svg?v=spans1" alt="Public repository totals, monthly creations, language counts, latest pushes and 7, 30 and 90 day push activity, plus creation-to-push spans"></a>
 
 
 
