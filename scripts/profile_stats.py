@@ -11,7 +11,7 @@ def get(path):
 
 def render(repos, today):
     mint,blue,amber,white,muted='#60e8bd','#80c7ff','#ffca88','#f4f8ff','#aec2d8'
-    s=['''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="744" viewBox="0 0 960 744" font-family="DejaVu Sans Mono, monospace">
+    s=['''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1040" viewBox="0 0 960 1040" font-family="DejaVu Sans Mono, monospace">
     <defs><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#61eac2"/><stop offset="1" stop-color="#287b94"/></linearGradient></defs>
     <style>
     @keyframes reveal{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -28,7 +28,7 @@ def render(repos, today):
         s.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" fill="{c}" font-weight="{weight}">{html.escape(str(v))}</text>')
     def limited(v,n):
         return v if len(v)<=n else v[:n-1]+'…'
-    box(0,0,960,744,'#0b131e',18)
+    box(0,0,960,1040,'#0b131e',18)
     box(28,26,11,11,mint,6,'beacon')
     txt(53,38,'PUBLIC REPOSITORIES   /   FORKS EXCLUDED',17,mint)
     txt(931,38,f'{today} UTC',16,muted,'end')
@@ -73,6 +73,24 @@ def render(repos, today):
         start=(today-datetime.timedelta(days=days-1)).isoformat()
         total=sum(r['pushed_at'][:10]>=start for r in pushed)
         txt(310+i*211,692,f'{days}d   {total}',20,[mint,blue,amber][i],weight=700)
+    txt(28,766,'TIME FROM CREATION TO LATEST PUSH',19,mint,weight=700)
+    txt(930,766,'UTC calendar days',15,muted,'end')
+    def span(r):
+        date = datetime.date.fromisoformat
+        return (date(r['pushed_at'][:10])-date(r['created_at'][:10])).days
+    valid = sorted((r for r in pushed if span(r) >= 0),key=span,reverse=True)
+    for i,(low,high,label) in enumerate([(0,1,'Same day'),(1,7,'1–6 days'),(7,30,'7–29 days'),(30,10**9,'30+ days')]):
+        n=sum(low<=span(r)<high for r in valid)
+        y=821+i*50
+        txt(28,y,label,16,white)
+        box(150,y-13,235,13,'#26384a')
+        box(150,y-13,round(235*n/max(len(valid),1)),13,[blue,mint,amber,'#c3afff'][i],6,'meter')
+        txt(441,y,n,18,white,'end')
+    txt(492,812,'Longest spans',17,blue,weight=700)
+    for i,r in enumerate(valid[:4]):
+        txt(492,851+i*37,limited(r['name'],30),16,white)
+        txt(930,851+i*37,f'{span(r)} days',16,amber,'end')
+    txt(28,1012,'Elapsed time includes gaps between pushes and automated updates.',15,muted)
     return ''.join(s)+'</svg>'
 
 if __name__=='__main__':
