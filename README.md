@@ -16,13 +16,10 @@
 
 ## `$ whoami` · Professional summary
 
-I’m **Suyash Mishra**, a B.Tech Computer Science and Engineering student at **KIIT, Bhubaneswar (Class of 2028)**. I build full-stack web apps and explore AI and machine learning. Two problems I’ve worked on are preventing double bookings in Wheelio and helping students read medical reports in another language through Konnichiwa Japan.
-
-I use **React, Node.js, Express and MongoDB** to build responsive interfaces and REST APIs with JWT authentication. In **Python**, I clean and visualize data, train models with scikit-learn and experiment with neural networks and natural language processing.
-
-I practice data structures, algorithms and object-oriented design in **Java**, run cloud workshops with **E Labs KIIT** and edit videos for **GDG KIIT**.
-
-**Open to internships and collaborations** in software engineering and AI/ML. [Get in touch ↗](mailto:suyashcsecore@gmail.com)
+I’m **Suyash Mishra**, a B.Tech Computer Science and Engineering student at **KIIT, Bhubaneswar (Class of 2028)**. Specializing in Full-stack Web Development (MERN, TypeScript), AI/ML, and Cloud Technologies.
+Experienced in building scalable REST APIs, JWT-based authentication systems, and responsive user interfaces. Strong foundation
+in Data Structures & Algorithms (250+ LeetCode problems), Machine Learning, NLP, and Deep Learning, with hands-on experience
+through production internships, a Top-50 hackathon finish, and technical communities. [Get in touch ↗](mailto:suyashcsecore@gmail.com)
 
 ## `$ jshell` · Can you book the car?
 
