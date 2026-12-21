@@ -44,10 +44,10 @@ To remove issue #1 by value, use `openIssues.remove(Integer.valueOf(1))` instead
 ## `$ ls projects/` · Featured work
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/japan-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/japan-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/japan-dark.svg?v=e80faa8">
-  <img src="assets/japan-light.svg?v=e80faa8" width="100%" alt="Mount Fuji at sunrise with a train crossing the foreground">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/fuji-dusk-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/fuji-dawn-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fuji-dusk.svg">
+  <img src="assets/fuji-dawn.svg" width="100%" alt="A bullet train crosses a lake below Mount Fuji as cherry petals drift past a torii gate and pagoda">
 </picture>
 
 ### [Konnichiwa Japan](https://github.com/suyashcsecore/Konnichiwa_Japan) · [Live demo ↗](https://konnichiwa-japan-full.vercel.app/)
@@ -79,8 +79,8 @@ The [PDF controller](https://github.com/suyashcsecore/Konnichiwa_Japan/blob/main
 </details>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-night-still.svg">
-  <img width="100%" src="assets/wheelio-night.svg?v=e80faa8" alt="A mint coupe driving past a city skyline at dusk">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheelio-neon-still.svg">
+  <img width="100%" src="assets/wheelio-neon.svg" alt="A mint coupe passes neon towers and streetlights on a rain-soaked road">
 </picture>
 
 ### [Wheelio](https://github.com/suyashcsecore/wheelio_1) · [Live demo ↗](https://wheelio-frontend.vercel.app/)
