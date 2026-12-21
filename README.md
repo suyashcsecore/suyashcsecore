@@ -1,13 +1,13 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sm-horizon-still.svg">
-  <img width="100%" src="assets/sm-horizon.svg" alt="Suyash Mishra · KIIT CSE 2028 · Bhubaneswar · Full-stack web and AI/ML · Open to internships and collaborations">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sm-starfall-still.svg">
+  <img width="100%" src="assets/sm-starfall.svg" alt="SM moon, shooting stars and a waterfront train · Suyash Mishra · KIIT CSE 2028 · Bhubaneswar · Full-stack web and AI/ML · Open to internships and collaborations">
 </picture>
 
 <p align="center">
-<a href="https://linkedin.com/in/suyashmishra2006"><img src="https://img.shields.io/badge/LinkedIn-Suyash_Mishra-14755C?style=flat-square&labelColor=15212b" alt="LinkedIn"></a>
-<a href="mailto:suyashcsecore@gmail.com"><img alt="Email Suyash" src="https://img.shields.io/badge/Email-Contact-14755C?style=flat-square&labelColor=15212b&logo=gmail&logoColor=white"></a>
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/suyashcsecore?style=flat-square&labelColor=15212b&color=14755C&logo=github">
-<img src="https://komarev.com/ghpvc/?username=suyashcsecore&style=flat-square&color=14755C&label=visitors" alt="Profile visits">
+<a href="https://linkedin.com/in/suyashmishra2006"><img src="https://img.shields.io/badge/LinkedIn-Suyash_Mishra-454277?style=for-the-badge&labelColor=161B34" alt="LinkedIn"></a>
+<a href="mailto:suyashcsecore@gmail.com"><img alt="Email Suyash" src="https://img.shields.io/badge/Email-Contact-454277?style=for-the-badge&labelColor=161B34&logo=gmail&logoColor=white"></a>
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/suyashcsecore?style=for-the-badge&labelColor=161B34&color=454277&logo=github">
+<img src="https://komarev.com/ghpvc/?username=suyashcsecore&style=for-the-badge&color=454277&label=visitors" alt="Profile visits">
 </p>
 
 <p align="center">
@@ -119,24 +119,40 @@ I used Multer for uploads. The [image transformations](https://github.com/suyash
 
 ## `$ cat stack.txt` · Tech stack
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-studio-still.svg">
-  <img width="100%" src="assets/stack-studio.svg" alt="Languages, frontend, backend, databases, AI and cloud tools. Expand below for the full stack.">
-</picture>
+<table>
+<tr><td width="148"><b>Languages</b></td><td>
+<img alt="Java" title="Java" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">　<img alt="Python" title="Python" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">　<img alt="JavaScript" title="JavaScript" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg">　<img alt="TypeScript" title="TypeScript" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">　<img alt="C" title="C" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg">　<img alt="C++" title="C++" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg">　<img alt="Bash" title="Bash" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg">　<img alt="Markdown" title="Markdown" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg">
+<br><sub>Java · Python · JavaScript · TypeScript · C · C++ · Bash · Markdown</sub></td></tr>
+<tr><td width="148"><b>Frontend</b></td><td>
+<img alt="React" title="React" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg">　<img alt="Redux" title="Redux" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg">　<img alt="Vite" title="Vite" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg">　<img alt="Tailwind" title="Tailwind" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg">　<img alt="HTML" title="HTML" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">　<img alt="CSS" title="CSS" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">　<img alt="Axios" title="Axios" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain.svg">　<img alt="React Router" title="React Router" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactrouter/reactrouter-original.svg">　<img alt="React Hook Form" title="React Hook Form" width="38" height="38" src="https://cdn.simpleicons.org/reacthookform">　<img alt="Motion" title="Motion" width="38" height="38" src="https://cdn.simpleicons.org/framer">
+<br><sub>React · Redux · Vite · Tailwind · HTML · CSS · Axios · React Router · React Hook Form · Motion</sub></td></tr>
+<tr><td width="148"><b>Backend</b></td><td>
+<img alt="Node.js" title="Node.js" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg">　<img alt="Express" title="Express" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg">　<img alt="npm" title="npm" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg">　<img alt="JWT" title="JWT" width="38" height="38" src="https://cdn.simpleicons.org/jsonwebtokens">　<img alt="Nodemon" title="Nodemon" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodemon/nodemon-original.svg">　<img alt="Clerk" title="Clerk" width="38" height="38" src="https://cdn.simpleicons.org/clerk">　<img alt="ImageKit" title="ImageKit" width="38" height="38" src="https://www.google.com/s2/favicons?domain=imagekit.io&sz=64">
+<br><sub>Node.js · Express · npm · JWT · Nodemon · Clerk · ImageKit</sub></td></tr>
+<tr><td width="148"><b>Databases</b></td><td>
+<img alt="MongoDB" title="MongoDB" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg">　<img alt="MySQL" title="MySQL" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">　<img alt="SQLite" title="SQLite" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg">　<img alt="Supabase" title="Supabase" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg">　<img alt="Firebase" title="Firebase" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg">　<img alt="Mongoose" title="Mongoose" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongoose/mongoose-original.svg">
+<br><sub>MongoDB · MySQL · SQLite · Supabase · Firebase · Mongoose</sub></td></tr>
+<tr><td width="148"><b>Cloud &amp; hosting</b></td><td>
+<img alt="AWS" title="AWS" width="38" height="38" src="https://skillicons.dev/icons?i=aws">　<img alt="Vercel" title="Vercel" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg">　<img alt="Netlify" title="Netlify" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg">　<img alt="Linux" title="Linux" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">　<img alt="Render" title="Render" width="38" height="38" src="https://cdn.simpleicons.org/render">
+<br><sub>AWS · Vercel · Netlify · Linux · Render</sub></td></tr>
+<tr><td width="148"><b>AI &amp; data</b></td><td>
+<img alt="NumPy" title="NumPy" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg">　<img alt="pandas" title="pandas" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg">　<img alt="Matplotlib" title="Matplotlib" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg">　<img alt="Seaborn" title="Seaborn" width="38" height="38" src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg">　<img alt="scikit-learn" title="scikit-learn" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg">　<img alt="Jupyter" title="Jupyter" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg">　<img alt="Anaconda" title="Anaconda" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg">　<img alt="Gemini" title="Gemini" width="38" height="38" src="https://cdn.simpleicons.org/googlegemini">　<img alt="Groq" title="Groq" width="38" height="38" src="https://www.google.com/s2/favicons?domain=groq.com&sz=64">
+<br><sub>NumPy · pandas · Matplotlib · Seaborn · scikit-learn · Jupyter · Anaconda · Gemini · Groq</sub></td></tr>
+<tr><td width="148"><b>Developer tools</b></td><td>
+<img alt="Git" title="Git" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">　<img alt="GitHub" title="GitHub" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">　<img alt="Postman" title="Postman" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg">　<img alt="VS Code" title="VS Code" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg">
+<br><sub>Git · GitHub · Postman · VS Code</sub></td></tr>
+<tr><td width="148"><b>Design &amp; video</b></td><td>
+<img alt="Figma" title="Figma" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg">　<img alt="After Effects" title="After Effects" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg">　<img alt="Canva" title="Canva" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg">
+<br><sub>Figma · After Effects · Canva</sub></td></tr>
+</table>
 
 <details>
-<summary><b>All technologies, libraries and creative tools</b></summary>
+<summary><b>Where I use these tools</b></summary>
 
-<table>
-<tr><td width="165"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=java,python,js,ts,c,cpp,bash&theme=dark" width="322" alt="Java · Python · JavaScript · TypeScript · C · C++ · Bash"><br><sub>Java · Python · JavaScript · TypeScript · C · C++ · Bash · SQL · Markdown</sub></td></tr>
-<tr><td width="165"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind,html,css&theme=dark" width="276" alt="React · Redux · Vite · Tailwind · HTML · CSS"><br><sub>React · Redux · Vite · Tailwind · HTML · CSS · Axios · React Router · Context API · React Hook Form · Framer Motion</sub></td></tr>
-<tr><td width="165"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,npm&theme=dark" width="138" alt="Node.js · Express · npm"><br><sub>Node.js · Express · npm · REST APIs · JWT · bcrypt · Clerk · Multer · Nodemon · ImageKit</sub></td></tr>
-<tr><td width="165"><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,firebase&theme=dark" width="230" alt="MongoDB · MySQL · SQLite · Supabase · Firebase"><br><sub>MongoDB · MySQL · SQLite · Supabase · Firebase · Mongoose</sub></td></tr>
-<tr><td width="165"><b>Cloud &amp; hosting</b></td><td><img src="https://skillicons.dev/icons?i=aws,vercel,netlify,linux&theme=dark" width="184" alt="AWS · Vercel · Netlify · Linux"><br><sub>AWS · Vercel · Netlify · Linux · EC2 · S3 · IAM · Render</sub></td></tr>
-<tr><td width="165"><b>AI &amp; data</b></td><td><img src="https://skillicons.dev/icons?i=py,anaconda,sklearn&theme=dark" width="138" alt="Python · Anaconda · scikit-learn"><br><sub>Python · Anaconda · scikit-learn · NumPy · pandas · Matplotlib · Seaborn · Jupyter · NLP · Deep learning · Gemini · Groq</sub></td></tr>
-<tr><td width="165"><b>Developer tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" width="184" alt="Git · GitHub · Postman · VS Code"><br><sub>Git · GitHub · Postman · VS Code · API testing · Bash scripting</sub></td></tr>
-<tr><td width="165"><b>Design &amp; video</b></td><td><img src="https://skillicons.dev/icons?i=figma,ae&theme=dark" width="92" alt="Figma · After Effects"><br><sub>Figma · After Effects · Canva · Video editing at GDG KIIT</sub></td></tr>
-</table>
+- **Web apps** · React Context, REST APIs, JWT, bcrypt and Multer for sign-in, bookings and image uploads.
+- **Cloud** · EC2, S3 and IAM for AWS workshops at E Labs KIIT.
+- **Data** · SQL, preprocessing, visualization and model evaluation. I’m exploring NLP and deep learning.
+- **Creative work** · Video editing for GDG KIIT.
 
 </details>
 
